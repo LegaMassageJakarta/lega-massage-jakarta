@@ -1,0 +1,895 @@
+/* ==========================
+   LEGA MASSAGE JAKARTA
+   PREMIUM STYLE
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #fff;
+}
+
+/* HEADER */
+
+header{
+    background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("images/banner.jpg") center/cover no-repeat;
+    min-height:auto;
+    color:#fff;
+}
+
+/* NAVBAR */
+
+nav{
+    width:100%;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:999;
+    transition:.3s;
+}
+
+nav{
+    background: rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+}
+
+.logo-area{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    background:#fff;
+    padding:6px;
+}
+
+.logo-area h2{
+    font-size:24px;
+    color:#fff;
+}
+
+.logo-area span{
+    color:#ddd;
+    font-size:14px;
+}
+
+/* MENU */
+
+nav ul{
+    display:flex;
+    gap:35px;
+    list-style:none;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#ffd700;
+}
+
+.hero{
+    min-height:auto;
+}
+.hero p{
+    max-width:800px;
+    line-height:1.8;
+}
+
+.hero h1{
+    font-size:55px;
+    max-width:900px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:700px;
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+/* BUTTON */
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#d4af37;
+    color:white;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+    background:#bf9723;
+}
+
+/* CONTAINER */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:90px 0;
+}
+
+.container h2{
+    text-align:center;
+    font-size:36px;
+    color:#0b6b47;
+    margin-bottom:40px;
+}
+
+/* HARGA */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:35px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#0b6b47;
+    margin-bottom:10px;
+}
+
+.card h1{
+    color:#d4af37;
+    font-size:35px;
+}
+/* ==========================
+   TABLE HARGA
+========================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:30px;
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+table tr:nth-child(even){
+    background:#f8f8f8;
+}
+
+table td{
+    padding:18px;
+    font-size:16px;
+    border-bottom:1px solid #eee;
+}
+
+/* ==========================
+   GALERI
+========================== */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:.4s;
+    cursor:pointer;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* ==========================
+   FITUR
+========================== */
+
+.feature{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    text-align:center;
+}
+
+.feature div{
+    background:#fff;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.feature div:hover{
+    transform:translateY(-10px);
+}
+
+.feature i{
+    font-size:45px;
+    color:#d4af37;
+    margin-bottom:15px;
+}
+
+.feature h3{
+    color:#0b6b47;
+}
+
+/* ==========================
+   KONTAK
+========================== */
+
+#contact p{
+    font-size:18px;
+    margin:15px 0;
+}
+
+#contact i{
+    color:#0b6b47;
+    margin-right:10px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+    background:#0b6b47;
+    color:#fff;
+    text-align:center;
+    padding:40px 20px;
+}
+
+footer h2{
+    margin-bottom:15px;
+}
+
+footer p{
+    color:#ddd;
+}
+/* ==========================
+   WHATSAPP FLOATING
+========================== */
+
+.wa-floating{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    z-index:9999;
+}
+
+.wa-floating a{
+    width:65px;
+    height:65px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#25D366;
+    color:#fff;
+    font-size:32px;
+    border-radius:50%;
+    text-decoration:none;
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+    animation:wa 1.8s infinite;
+}
+
+@keyframes wa{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.1);}
+    100%{transform:scale(1);}
+}
+
+/* ==========================
+   ANIMASI
+========================== */
+
+.card,
+.feature div,
+.gallery img{
+    animation:fadeUp .8s ease;
+}
+
+@keyframes fadeUp{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:900px){
+
+nav{
+flex-direction:column;
+padding:15px;
+}
+
+nav ul{
+margin-top:15px;
+gap:18px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero h1{
+font-size:36px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+.logo{
+width:60px;
+height:60px;
+}
+
+.container h2{
+font-size:30px;
+}
+
+}
+
+@media(max-width:600px){
+
+.hero h1{
+font-size:28px;
+}
+
+.hero p{
+font-size:15px;
+}
+
+.cards{
+grid-template-columns:1fr;
+}
+
+.gallery{
+grid-template-columns:1fr;
+}
+
+.feature{
+grid-template-columns:1fr;
+}
+
+table td{
+font-size:14px;
+padding:12px;
+}
+
+.btn{
+padding:14px 25px;
+}
+
+}
+/* TESTIMONI */
+
+.testimonial{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.testi-card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.testi-card:hover{
+transform:translateY(-8px);
+}
+
+.testi-card h4{
+margin-top:20px;
+color:#0b6b47;
+}
+.faq{
+background:#fff;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+
+.faq h3{
+margin-top:20px;
+color:#0b6b47;
+}
+
+.faq p{
+margin-top:10px;
+}
+.banner img{
+    width:100%;
+    display:block;
+    max-height:450px;
+    object-fit:cover;
+}
+
+.services{
+    padding:60px 20px;
+    text-align:center;
+    background:#ffffff;
+}
+
+.services h2{
+    margin-bottom:40px;
+    color:#0b7d5a;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:15px 0 10px;
+    color:#0b7d5a;
+}
+
+.card p{
+    padding:0 15px 20px;
+    color:#555;
+}
+.card p{
+    padding:0 20px 20px;
+    color:#555;
+    line-height:1.7;
+    font-size:14px;
+    text-align:center;
+}
+
+.card h3{
+    margin:15px 0 10px;
+    color:#0b7d5a;
+}
+.info-terapis{
+    max-width:700px;
+    margin:25px auto;
+    color:#fff;
+    font-size:16px;
+    line-height:1.8;
+    text-align:center;
+}
+.banner{
+    width:100%;
+    overflow:hidden;
+}
+
+.banner img{
+    width:100%;
+    display:block;
+    border-radius:12px;
+}
+.services{
+    padding:50px 20px;
+    text-align:center;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,.1);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:10px;
+}
+
+.card p{
+    padding:0 15px 15px;
+}
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+}
+#about,
+#about p,
+#about h2{
+    color:#222;
+}
+
+#price,
+#price h2,
+#price td,
+#price tr{
+    color:#222;
+}
+#about h2,
+#price h2,
+#gallery h2,
+#contact h2{
+    color:#111 !important;
+}
+.container{
+    background:#fff;
+    color:#222 !important;
+}
+
+.container p,
+.container td,
+.container h2,
+.container h3{
+    color:#222 !important;
+}
+table,
+table td,
+table tr{
+    color:#222 !important;
+}
+
+}
+#contact{
+    background:#fff;
+    color:#222 !important;
+}
+
+#contact h2{
+    color:#0b6b47 !important;
+}
+
+#contact p{
+    color:#222 !important;
+    font-size:18px;
+}
+
+#contact i{
+    color:#0b6b47 !important;
+}
+header{
+    color:#fff;
+}
+/* PAKSA WARNA KONTAK */
+
+#contact{
+    color:#222 !important;
+}
+
+#contact h2{
+    color:#0b6b47 !important;
+}
+
+#contact p{
+    color:#222 !important;
+}
+
+#contact p i{
+    color:#0b6b47 !important;
+
+}
+/* FORCE WARNA KONTAK */
+
+section#contact{
+    background:#fff !important;
+}
+
+section#contact h2{
+    color:#0b6b47 !important;
+}
+
+section#contact p{
+    color:#222 !important;
+    opacity:1 !important;
+}
+
+section#contact i{
+    color:#0b6b47 !important;
+}
+/* PERBAIKI KONTAK */
+
+#contact p{
+    color:#333 !important;
+    font-weight:500;
+}
+
+#contact p,
+#contact p *{
+    color:#333 !important;
+}
+
+#contact i{
+    color:#0b6b47 !important;
+}
+#contact p{
+    opacity:1 !important;
+}
+#contact p{
+    color:#333 !important;
+}
+
+#contact i{
+    color:#0b6b47 !important;
+}
+.logo img{
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+.hero img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.site-logo img,
+.logo img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 15px;
+}
+.header-logo{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+.header-logo img{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    object-fit:contain;
+}
+.header-logo img{
+    height: 70px;
+    width: auto;
+    display: block;
+}
+
+.hero-banner img{
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+}
+.brand{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.header-logo img{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    background:#fff;
+    padding:5px;
+}
+
+.header-text h2{
+    margin:0;
+    color:#fff;
+}
+
+.header-text span{
+    color:#ddd;
+    font-size:14px;
+}
+.wa-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 32px;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,.3);
+    transition: transform .3s ease;
+}
+
+.wa-button:hover {
+    transform: scale(1.15);
+}
+.wa-button {
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.15);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+.header-logo img {
+    width: 130px;
+    height: 130px;
+}
+/* RAPIIKAN HERO SECTION */
+
+.hero{
+    padding-top: 280px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 60px;
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.hero h1{
+    font-size: 42px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.hero p{
+    max-width: 850px;
+    margin: 0 auto 25px;
+    line-height: 1.8;
+}
+
+.info-terapis{
+    margin-top: 20px;
+    margin-bottom: 35px;
+}
+
+.btn{
+    margin-top: 15px;
+}
+
+/* BANNER NAIK KE ATAS */
+
+.hero-banner{
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.hero-banner img{
+    display:block;
+    width:100%;
+    border-radius:0;
+}
+@media(max-width:768px){
+
+    .brand{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .header-text h2{
+        font-size:28px;
+    }
+
+    nav{
+        padding:15px;
+    }
+
+    nav ul{
+        margin-top:15px;
+    }
+
+.hero h1{
+    font-size: 42px;
+    line-height: 1.4;
+    word-break: normal;
+    overflow-wrap: break-word;
+}
+
+.hero p{
+    line-height: 1.9;
+}
+@media (max-width:768px){
+
+    nav{
+        padding:15px;
+    }
+
+    .hero{
+        padding-top: 320px;
+    }
+
+    .hero h1{
+        font-size: 28px;
+        line-height: 1.4;
+    }
+    @media (max-width:768px){
+    .header-logo img{
+        width:130px;
+        height:130px;
+    }
+
+    .hero{
+        padding-top:350px;
+    }
